@@ -2,7 +2,7 @@
 
 Clean-MVC weather app for iOS — current conditions with animated, state-driven backgrounds, hourly and 5-day forecasts, city search, and automatic local weather.
 
-![Swift](https://img.shields.io/badge/Swift-5.9-F05138?logo=swift&logoColor=white) ![Platform](https://img.shields.io/badge/iOS-16%2B-blue) ![Architecture](https://img.shields.io/badge/Architecture-MVC-orange) ![License](https://img.shields.io/badge/License-MIT-green)
+![CI](https://github.com/ranazaid/weather-swift/actions/workflows/ci.yml/badge.svg) ![Swift](https://img.shields.io/badge/Swift-5.9-F05138?logo=swift&logoColor=white) ![Platform](https://img.shields.io/badge/iOS-16%2B-blue) ![Architecture](https://img.shields.io/badge/Architecture-MVC-orange) ![License](https://img.shields.io/badge/License-MIT-green)
 
 | ![](Screenshots/1.png) | ![](Screenshots/2.png) | ![](Screenshots/3.png) |
 |---|---|---|
